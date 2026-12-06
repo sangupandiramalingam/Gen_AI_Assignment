@@ -28,17 +28,18 @@ Both strategies use the same abstracts, model, conflict categories and JSON outp
 
 ## 4. Project Structure
 
+## 4. Project Structure
 
-Gen_AI_Assignment/
-├── Abstracts/          # Abstracts of six papers
-├── Gold_Labels/        # Three reference JSON files
-├── Prompts/            # Two prompt templates
-├── outputs/            # LLM-generated JSON predictions
-├── main.py             # Main Python program
-├── requirements.txt    # Required Python packages
-├── .env.example        # API key configuration example
-├── .gitignore
-└── README.md
+- `Abstracts/` - Abstracts of six research papers.
+- `Gold_Labels/` - Three reference JSON files.
+- `Prompts/` - Zero-shot and Structured prompt templates.
+- `outputs/` - Six formal JSON predictions.
+- `preliminary_outputs/` - Initial testing output.
+- `main.py` - Main Python program.
+- `requirements.txt` - Required Python libraries.
+- `.env.example` - API key configuration example.
+- `.gitignore` - Files excluded from Git.
+- `README.md` - Project documentation.
 
 
 ## 5. Installation and Setup
