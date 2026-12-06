@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Deep neural recommendation architectures reliably outperform state-of-the-art non-neural baselines in top-n collaborative filtering recommendation tasks.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A claims that its deep neural collaborative filtering (NCF) model achieves significant improvements over existing state-of-the-art methods. In contrast, Paper B conducts a systematic reproducibility study evaluating recent neural recommendation proposals and discovers widespread replication failures, demonstrating that the vast majority either cannot be reproduced with reasonable effort or are readily outperformed by simpler, non-neural heuristic baselines."
+}

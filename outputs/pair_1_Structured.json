@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Whether attention mechanisms in NLP models can provide meaningful explanations for model predictions.",
+    "conflict_type": "methodological_disagreement",
+    "explanation": "Paper A argues that attention weights do not provide meaningful explanations because they are uncorrelated with feature importance metrics and alternative attention distributions yield identical predictions. Paper B challenges the assumptions and testing methods of Paper A, arguing that explainability depends on the definition of explanation and proposing four alternative evaluation protocols under which attention can meaningfully interpret model behavior."
+}

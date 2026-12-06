@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "ramalingam-pair1",
+    "domain": "natural language processing",
+    "paper_a": {
+        "title": "Attention is not Explanation",
+        "authors": "Sarthak Jain and Byron C. Wallace",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.18653/v1/N19-1357"
+    },
+    "paper_b": {
+        "title": "Attention is not not Explanation",
+        "authors": "Sarah Wiegreffe and Yuval Pinter",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+    },
+    "conflicting_claim": "Attention weights can be used to explain why recurrent neural networks make particular predictions in NLP tasks.",
+    "conflict_type": "definition_scope_mismatch",
+    "evidence_a": "Figure 1 on page 3543 (PDF page 1) shows a negative movie review with two different attention distributions. Although the distributions highlight different words, both produce effectively the same prediction score of 0.01. The researchers also found that attention weights often have weak relationships with other measures of feature importance.",
+    "evidence_b": "In Section 3.4, Table 3 on page 16 (PDF page 6), the researchers use attention weights to guide another classification model. On the IMDb dataset, the model achieved an F1 score of 0.905 using the original LSTM attention weights, compared to 0.863 using equal weights and 0.700 using adversarial weights. This suggests that the learned attention weights contain useful information.",
+    "explanation": "The first paper argues that attention weights are not reliable explanations because different attention distributions can produce similar predictions. The second paper questions whether this is enough to conclude that attention cannot explain model behavior. Using different experimental tests, the researchers show that learned attention weights can contain meaningful information. The disagreement mainly comes from how the two papers define and evaluate an explanation."
+}

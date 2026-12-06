@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "ramalingam-pair3",
+    "domain": "psychology",
+    "paper_a": {
+        "title": "Inhibiting and Facilitating Conditions of the Human Smile: A Nonobtrusive Test of the Facial Feedback Hypothesis",
+        "authors": "Fritz Strack, Leonard L. Martin, and Sabine Stepper",
+        "year": 1988,
+        "doi_or_url": "https://doi.org/10.1037/0022-3514.54.5.768"
+    },
+    "paper_b": {
+        "title": "Registered Replication Report: Strack, Martin, & Stepper (1988)",
+        "authors": "Eric-Jan Wagenmakers et al.",
+        "year": 2016,
+        "doi_or_url": "https://doi.org/10.1177/1745691616674458"
+    },
+    "conflicting_claim": "Activating the facial muscles used for smiling increases humor ratings compared to preventing these muscles from being used.",
+    "conflict_type": "replication_failure",
+    "evidence_a": "In Study 1, the researchers tested 92 participants. The average cartoon rating was 5.14 for the teeth group, 4.32 for the lips group and 4.77 for the hand group. The difference between the teeth and lips groups was 0.82 points. These results are shown in Table 1 on page 772 (PDF page 5).",
+    "evidence_b": "The researchers repeated the experiment across 17 laboratories, with 1,894 participants included in the analysis. They found an average estimated difference of only 0.03 points, with a 95% confidence interval of -0.11 to 0.16. None of the 17 studies found a difference as large as the original study. These results are presented in Figure 4 on page 923 (PDF page 7).",
+    "explanation": "The first paper found that participants in the teeth group rated the cartoons funnier than those in the lips group. The second paper tried to reproduce this result but found almost no difference between the two groups. Changes in the experimental setup, such as different cartoons, video recording and rating questions, might have influenced the results, but the exact reason is unknown. This does not mean that the entire facial feedback hypothesis is wrong."
+}

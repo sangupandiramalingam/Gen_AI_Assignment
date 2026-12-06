@@ -1,0 +1,22 @@
+
+{
+    "pair_id": "ramalingam-pair2",
+    "domain": "computer science",
+    "paper_a": {
+        "title": "Neural Collaborative Filtering",
+        "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, and Tat-Seng Chua",
+        "year": 2017,
+        "doi_or_url": "https://doi.org/10.1145/3038912.3052569"
+    },
+    "paper_b": {
+        "title": "Are We Really Making Much Progress? A Worrying Analysis of Recent Neural Recommendation Approaches",
+        "authors": "Maurizio Ferrari Dacrema, Paolo Cremonesi, and Dietmar Jannach",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.1145/3298689.3347058"
+    },
+    "conflicting_claim": "The NeuMF model provides better recommendation performance than traditional recommendation methods on the MovieLens and Pinterest datasets.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "In Section 4.2, the researchers compare NeuMF with existing recommendation methods using HR@10 and NDCG@10. They report that NeuMF performs better than the selected baselines on both MovieLens and Pinterest, with average relative improvements of 4.5% over eALS and 4.9% over BPR. The results are shown in Figures 4 and 5 on PDF page 7.",
+    "evidence_b": "Section 3.5, Table 6 (PDF page 6) shows that traditional methods can perform better than NeuMF. On Pinterest, ItemKNN achieved an HR@10 of 0.8744 compared to NeuMF's 0.8719. On MovieLens, SLIM achieved an NDCG@10 of 0.4470 compared to NeuMF's 0.4369.",
+    "explanation": "The first paper reports better recommendation performance using NeuMF compared to the methods it tested. The second paper reproduced the original results but found that stronger traditional algorithms could outperform NeuMF. The disagreement mainly comes from the choice and tuning of the baseline methods used for comparison. This shows that a more complex neural model does not always provide better recommendations."
+}

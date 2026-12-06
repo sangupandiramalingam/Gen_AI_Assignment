@@ -1,0 +1,5 @@
+{
+    "conflicting_claim": "Holding a pen in the mouth to facilitate facial muscles associated with smiling increases affective humor responses to cartoons compared to inhibiting those muscles.",
+    "conflict_type": "replication_failure",
+    "explanation": "Paper A found that unobtrusively manipulating facial expressions using a pen in the mouth significantly influenced humor ratings, supporting the facial feedback hypothesis. Paper B conducted a large-scale, 17-lab Registered Replication Report of Paper A's experiment using the same vetted protocol and failed to replicate the original effect, finding a difference near zero."
+}
