@@ -129,57 +129,117 @@ presented in the assignment report.
 
 ## 8. Assignment 2: Retrieval-Augmented Generation (RAG)
 
-The same three paper pairs and gold labels from Assignment 1 are used here. The structured prompt was chosen because it tied with zero-shot in Assignment 1 and gave a clear comparison procedure. Instead of passing only abstracts, the new pipeline retrieves relevant full-paper passages and asks the model to cite them.
+In Assignment 1, I provided only the abstracts of the research papers to the LLM. In this assignment, I extended the same project using RAG to understand whether retrieving evidence from the full papers helps the model identify scientific disagreements more accurately.
 
-### RAG setup
+I reused the same three paper pairs and gold labels. Both prompting strategies in Assignment 1 achieved the same accuracy, but I selected the structured prompt because it provides a clear approach to comparing claims, methods and results.
 
-- PDF parser: PyMuPDF 1.26.6 (six PDFs, 66 pages, 595 chunks).
-- Chunk size: 120 words with 25-word overlap, within detected sections and PDF pages. Section detection is heuristic; page and chunk identifiers are retained.
-- Embedding: all-MiniLM-L6-v2, 384 dimensions, using Chroma's ONNX embedding function.
-- Vector store: persistent ChromaDB 1.5.9, cosine similarity, filtered separately by paper and pair.
-- Baseline: four passages per paper. Wider retrieval: eight per paper. Focused retrieval: eight paper-specific seeds plus up to three consecutive chunks from the same section, with duplicates removed.
-- Generation model: Gemini 3.8 Flash (`gemini-3.8-flash`), temperature 0.0, JSON output. The same model was used in Assignment 1. Every explanation statement is instructed to cite a retrieved passage; the manual audit checks the actual support.
+### Experimental Setup
 
-### Run the RAG project
+- PDF parser: PyMuPDF 1.26.6
+- Research papers: 6
+- Total PDF pages: 66
+- Total chunks: 595
+- Chunk size: 120 words
+- Chunk overlap: 25 words
+- Embedding model: all-MiniLM-L6-v2
+- Embedding dimensions: 384
+- Vector database: ChromaDB 1.5.9
+- Similarity measure: Cosine similarity
+- Generation model: Gemini 3.5 Flash Lite
+- Temperature: 0.0
 
-Use a separate clone or backup the submitted `rag_results/` first. The results are tied to the exact PDF editions and retrieval configuration in `manifest.json`. If using different editions, re-run the experiments and review the citations again. Python 3.12 was tested for A2.
+### Retrieval Strategies
 
-Place the six full PDFs in `Data/`, named `Pair_1_Paper_A.pdf` through `Pair_3_Paper_B.pdf`, following the gold-label order. Do not upload the PDFs or the `.env` file to GitHub. The PDF sources used were:
+- Baseline retrieval: 4 passages from each paper (8 in total).
+- Wider retrieval: 8 passages from each paper (16 in total).
+- Focused retrieval: Paper-specific search queries with additional neighbouring chunks from the same section.
+
+The purpose of testing different retrieval strategies was to understand whether increasing the retrieved context or improving the search query helps the model find more relevant evidence.
+
+### Project Structure
+
+- `rag.py` - PDF extraction, chunking, embedding, indexing and retrieval.
+- `resume_gemini.py` - Generates predictions using the retrieved passages.
+- `evaluate_rag.py` - Compares predictions with the gold labels.
+- `rag_results/` - Stores predictions, retrieval details and evaluation results.
+- `requirements-rag.txt` - Required Python libraries.
+- `rag_runs/` - Stores the local vector database and retrieved passages. This folder is excluded from GitHub.
+
+### Running the Project
+
+Place the six full research papers in the `Data/` folder using the corresponding paper pair names.
+
+The paper sources are:
 
 - Pair 1: [Paper A](https://aclanthology.org/N19-1357.pdf), [Paper B](https://aclanthology.org/D19-1002.pdf).
-- Pair 2: [Paper A](https://hexiangnan.github.io/papers/www17-ncf.pdf), [Paper B, author-hosted arXiv v3](https://paolocremonesi.faculty.polimi.it/wp-content/uploads/2020/02/1907.06902.pdf).
-- Pair 3: the originally supplied PDFs, [Paper A DOI](https://doi.org/10.1037/0022-3514.54.5.768), [Paper B DOI](https://doi.org/10.1177/1745691616674458).
+- Pair 2: [Paper A](https://hexiangnan.github.io/papers/www17-ncf.pdf), [Paper B](https://paolocremonesi.faculty.polimi.it/wp-content/uploads/2020/02/1907.06902.pdf).
+- Pair 3: [Paper A](https://doi.org/10.1037/0022-3514.54.5.768), [Paper B](https://doi.org/10.1177/1745691616674458).
 
-Create a local `.env` file with your own Gemini API key (`GEMINI_API_KEY=your_api_key_here`). Do not share or commit this file.
+Create a `.env` file and add your Gemini API key.
+
+```text
+GEMINI_API_KEY=your_api_key_here
+```
+
+Install the required libraries:
 
 ```powershell
 python -m pip install -r requirements-rag.txt
-python rag.py --retrieve-only
-python resume_gemini.py
-python evaluate_rag.py --bundle
 ```
 
-The first command installs the required packages; the retrieval step downloads the embedding model if needed. `resume_gemini.py` sends the exact saved prompts to Gemini using its `generateContent` REST API (the same model and configuration as `rag.py`). Existing completed predictions are retained. The API may have rate limits or daily quota limits.
+Extract, index and retrieve the relevant passages:
 
-- `rag.py`: reads the full papers, chunks, embeds, indexes and retrieves text; also supports direct Gemini generation.
-- `resume_gemini.py`: generates Gemini predictions from the saved evidence, allowing interrupted runs to continue without replacing completed results.
-- `rag_results/`: predictions, retrieval metadata, corpus manifest, citation audit and comparison.
-- `evaluate_rag.py`: checks exact labels, preserves reviewed citation assessments and creates a private review bundle. It does not automatically judge whether a scientific statement is correct.
-- `rag_runs/`: local vector database and actual passage text; excluded from Git.
+```powershell
+python rag.py --retrieve-only
+```
 
-The citation audit was prepared with ChatGPT assistance by checking the generated statements against the retrieved PDF passages. It remains available for the student's own verification.
-
-### Resume from the saved evidence
-
-The private local-run package also contains the original nine retrieved evidence files and exact prompts in `rag_runs/cb65e7565a0c5da5/`. If you extracted this package into the existing Assignment 1 project, there is no need to re-index the PDFs before running Gemini. With your original Python venv active:
+Generate the predictions:
 
 ```powershell
 python resume_gemini.py
+```
+
+Evaluate the results:
+
+```powershell
 python evaluate_rag.py --bundle
 ```
 
-If a request fails, run `python resume_gemini.py` again after the service recovers. Already completed Gemini predictions are skipped. The private review bundle contains full retrieved passages and must not be committed.
+If an API request fails, the generation program can be restarted without repeating the completed experiments.
+
+The API key, original PDFs and private citation review bundle are not included in the repository.
 
 ### Results
 
-Generation is pending in this Gemini-only package. The model metadata request succeeded; the generation attempt timed out and two retries returned HTTP 503. No Gemini predictions or evaluation scores are reported until real responses are obtained. The comparison with Assignment 1 will be updated after generation and citation review.
+Assignment 1 (Structured prompting): 33.3% conflict-type accuracy.
+
+Assignment 2 (Baseline RAG): 66.7% conflict-type accuracy.
+
+Assignment 2 (Wider RAG): 66.7% conflict-type accuracy.
+
+Main conflicting claims identified correctly: 3 out of 3 pairs in both RAG settings.
+
+Supported citation references: 26 out of 29 (89.7%), based on a ChatGPT-assisted citation review.
+
+### Observations
+
+- Pair 1 was classified correctly using RAG, whereas the model selected an incorrect conflict type in Assignment 1.
+- Pair 2 remained difficult to classify. Although the model understood the disagreement, it selected contradictory results instead of methodological disagreement.
+- Pair 3 was classified correctly in both assignments.
+- Increasing the number of retrieved passages from 8 to 16 did not improve conflict-type accuracy.
+- Focused retrieval helped recover more specific numerical evidence from the papers.
+- Three generated explanations contained statements without supporting citations. I learned that providing references does not automatically guarantee that every statement is supported.
+
+### Limitations and Learning
+
+I initially attempted to use Gemini 3.8 Flash, but repeated API availability errors interrupted the experiments. I switched to Gemini 3.5 Flash Lite and completed all six baseline and wider retrieval experiments.
+
+The focused retrieval was completed, but its generation experiments could not be completed due to API availability issues.
+
+Since the Gemini model changed between the two assignments, the improvement in accuracy cannot be attributed entirely to RAG.
+
+Through this assignment, I gained a better understanding of document chunking, embeddings, vector databases, semantic retrieval and the importance of verifying generated citations.
+
+ChatGPT assisted with implementation, debugging, citation review and documentation. I executed the Gemini experiments locally.
+
+The detailed comparison and failure analysis are available in the Assignment 2 report.
