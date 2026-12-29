@@ -1,0 +1,40 @@
+{
+  "conflicting_claim": "Paper A claims that subjects report more intense humor responses when cartoons are presented under facilitating conditions (holding a pen with their teeth) than under inhibiting conditions (holding a pen with their lips) [P3-A-p001-c002], supporting the facial feedback hypothesis [P3-A-p003-c008]. In contrast, Paper B reports that a multilab direct replication of Study 1 from Strack et al. (1988) yielded a negligible rating difference of 0.03 units between the smile and pout conditions, indicating that the original finding has not been successfully replicated [P3-B-p001-c006].",
+  "conflict_type": "replication_failure",
+  "explanation": "Both papers address the common research question of whether facial activity influences affective responses as proposed by the facial feedback hypothesis [P3-A-p001-c001, P3-B-p001-c005]. Paper A reported that participants rating cartoons gave higher funniness ratings when holding a pen with their teeth compared to holding it with their lips [P3-A-p001-c002, P3-A-p003-c008]. Paper B, which describes a multilab direct replication involving 17 independent laboratories following a vetted protocol, found no significant difference in funniness ratings between these conditions, thereby failing to replicate the original results [P3-B-p001-c006, P3-B-p002-c002].",
+  "model": "gemini-3.5-flash-lite",
+  "model_version": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "pair": 3,
+  "setting": "baseline",
+  "prompt_sha256": "e2f85a560524c60c231d8c1a90c813c0558896721310d1c787197eeba8d882a2",
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "cited_ids": [
+    "P3-A-p001-c001",
+    "P3-B-p001-c005",
+    "P3-A-p001-c002",
+    "P3-A-p003-c008",
+    "P3-B-p001-c006",
+    "P3-B-p002-c002"
+  ],
+  "unknown_citation_ids": [],
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 360,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1945,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1945
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2305,
+    "traffic_type": null
+  },
+  "elapsed_seconds": 1.6
+}

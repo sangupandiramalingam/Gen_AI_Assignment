@@ -9,3 +9,12 @@
 __pycache__/
 *.pyc
 Data/
+# Local RAG index and source passage text
+rag_runs/
+*.tmp
+
+# Private manual-review bundle with source text
+Assignment2_review_bundle.zip
+# Downloaded local model and temporary page images
+*.gguf
+/tmp/

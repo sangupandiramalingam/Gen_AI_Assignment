@@ -1,0 +1,346 @@
+{
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "reviewer": "",
+  "instructions": "Check the statement and citation text against the retrieved passage and original PDF. Use true/false for correctness or null if not yet checked. Mark evidence as full, partial, missing, or null. Do not equate retrieval success with support.",
+  "experiments": {
+    "pair_1_baseline": {
+      "prediction_sha256": "1d9a233520eebe99875ad74c1fee67547b0f98ea258d0e143f6bf12514a64f84",
+      "type_correct": true,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[P1-A-p001-c003, P1-B-p008-c008]",
+          "passage_id": "P1-A-p001-c003",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p001-c003, P1-B-p008-c008]",
+          "passage_id": "P1-B-p008-c008",
+          "source_available": true,
+          "source_page": 8,
+          "source_section": "5 Defining Explanation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p001-c003, P1-A-p009-c005]",
+          "passage_id": "P1-A-p001-c003",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p001-c003, P1-A-p009-c005]",
+          "passage_id": "P1-A-p009-c005",
+          "source_available": true,
+          "source_page": 9,
+          "source_section": "6 Discussion and Conclusions",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p002-c006, P1-B-p008-c005, P1-B-p009-c004]",
+          "passage_id": "P1-B-p002-c006",
+          "source_available": true,
+          "source_page": 2,
+          "source_section": "2 Attention Might be Explanation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p002-c006, P1-B-p008-c005, P1-B-p009-c004]",
+          "passage_id": "P1-B-p008-c005",
+          "source_available": true,
+          "source_page": 8,
+          "source_section": "5 Defining Explanation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p002-c006, P1-B-p008-c005, P1-B-p009-c004]",
+          "passage_id": "P1-B-p009-c004",
+          "source_available": true,
+          "source_page": 9,
+          "source_section": "6 Attention is All you Need it to Be",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p009-c004]",
+          "passage_id": "P1-B-p009-c004",
+          "source_available": true,
+          "source_page": 9,
+          "source_section": "6 Attention is All you Need it to Be",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    },
+    "pair_1_improved": {
+      "prediction_sha256": "a6a5cb2c032ddc092c1c00e9335b8b4c125d771f875bef926728454139e5b582",
+      "type_correct": true,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[P1-A-p002-c003, P1-B-p001-c004]",
+          "passage_id": "P1-A-p002-c003",
+          "source_available": true,
+          "source_page": 2,
+          "source_section": "1 Introduction and Motivation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p002-c003, P1-B-p001-c004]",
+          "passage_id": "P1-B-p001-c004",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "1 Introduction",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p001-c003, P1-A-p002-c003]",
+          "passage_id": "P1-A-p001-c003",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-A-p001-c003, P1-A-p002-c003]",
+          "passage_id": "P1-A-p002-c003",
+          "source_available": true,
+          "source_page": 2,
+          "source_section": "1 Introduction and Motivation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p008-c005]",
+          "passage_id": "P1-B-p008-c005",
+          "source_available": true,
+          "source_page": 8,
+          "source_section": "5 Defining Explanation",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P1-B-p009-c004]",
+          "passage_id": "P1-B-p009-c004",
+          "source_available": true,
+          "source_page": 9,
+          "source_section": "6 Attention is All you Need it to Be",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    },
+    "pair_2_baseline": {
+      "prediction_sha256": "3494fc68c0c99f84f779de8dfa791f3ad050c37ac2ee3ac22e636f3556fe278a",
+      "type_correct": false,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[Paper A, PDF p. 1, P2-A-p001-c004, P2-A-p002-c003]",
+          "passage_id": "P2-A-p001-c004",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "ABSTRACT",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper A, PDF p. 1, P2-A-p001-c004, P2-A-p002-c003]",
+          "passage_id": "P2-A-p002-c003",
+          "source_available": true,
+          "source_page": 2,
+          "source_section": "1. INTRODUCTION",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper B, PDF p. 8, P2-B-p008-c008]",
+          "passage_id": "P2-B-p008-c008",
+          "source_available": true,
+          "source_page": 8,
+          "source_section": "4.2 Progress Assessment",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    },
+    "pair_2_improved": {
+      "prediction_sha256": "8200e0b815ce28f86720e97c0d64f0c80442884f13d9ff38d6f25cae58a910c1",
+      "type_correct": false,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[Paper A, PDF p. 1, P2-A-p001-c004]",
+          "passage_id": "P2-A-p001-c004",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "ABSTRACT",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper B, PDF p. 8, P2-B-p008-c008]",
+          "passage_id": "P2-B-p008-c008",
+          "source_available": true,
+          "source_page": 8,
+          "source_section": "4.2 Progress Assessment",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    },
+    "pair_3_baseline": {
+      "prediction_sha256": "821642f3effb4df26e65e2a8e7f89438637c1182a06c4205d4d817aa36c85725",
+      "type_correct": true,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[P3-A-p001-c001, P3-B-p001-c005]",
+          "passage_id": "P3-A-p001-c001",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Unidentified",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P3-A-p001-c001, P3-B-p001-c005]",
+          "passage_id": "P3-B-p001-c005",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P3-A-p001-c002, P3-A-p003-c008]",
+          "passage_id": "P3-A-p001-c002",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Unidentified",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P3-A-p001-c002, P3-A-p003-c008]",
+          "passage_id": "P3-A-p003-c008",
+          "source_available": true,
+          "source_page": 3,
+          "source_section": "Unidentified",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P3-B-p001-c006, P3-B-p002-c002]",
+          "passage_id": "P3-B-p001-c006",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[P3-B-p001-c006, P3-B-p002-c002]",
+          "passage_id": "P3-B-p002-c002",
+          "source_available": true,
+          "source_page": 2,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    },
+    "pair_3_improved": {
+      "prediction_sha256": "8c862df51a33b17df3f0f93682e89abb84d506f0ce011b7b3906d143da2bd30e",
+      "type_correct": true,
+      "claim_correct": null,
+      "claim_note": "",
+      "evidence_a": null,
+      "evidence_b": null,
+      "evidence_note": "",
+      "all_statements_cited": null,
+      "citation_occurrences": [
+        {
+          "citation": "[Paper A, PDF p. 1, P3-A-p001-c001; Paper B, PDF p. 1, P3-B-p001-c005]",
+          "passage_id": "P3-A-p001-c001",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Unidentified",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper A, PDF p. 1, P3-A-p001-c001; Paper B, PDF p. 1, P3-B-p001-c005]",
+          "passage_id": "P3-B-p001-c005",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper A, PDF p. 1, P3-A-p001-c002]",
+          "passage_id": "P3-A-p001-c002",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Unidentified",
+          "correct": null,
+          "note": ""
+        },
+        {
+          "citation": "[Paper B, PDF p. 1, P3-B-p001-c006]",
+          "passage_id": "P3-B-p001-c006",
+          "source_available": true,
+          "source_page": 1,
+          "source_section": "Abstract",
+          "correct": null,
+          "note": ""
+        }
+      ],
+      "other_notes": ""
+    }
+  }
+}

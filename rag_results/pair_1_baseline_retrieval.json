@@ -1,0 +1,93 @@
+{
+  "pair": 1,
+  "setting": "baseline",
+  "seed_k_per_paper": 4,
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "query": "Attention is not Explanation; Attention is not not Explanation: attention weights, prediction, explanation, feature importance, alternative attention distributions, evaluation",
+  "passages": {
+    "A": [
+      {
+        "rank": 1,
+        "id": "P1-A-p001-c003",
+        "cosine_similarity": 0.660844,
+        "section": "Abstract",
+        "paper": "A",
+        "pair": 1,
+        "filename": "Pair_1_Paper_A.pdf",
+        "page": 1
+      },
+      {
+        "rank": 2,
+        "id": "P1-A-p009-c006",
+        "cosine_similarity": 0.659664,
+        "paper": "A",
+        "filename": "Pair_1_Paper_A.pdf",
+        "section": "6 Discussion and Conclusions",
+        "page": 9,
+        "pair": 1
+      },
+      {
+        "rank": 3,
+        "id": "P1-A-p009-c005",
+        "cosine_similarity": 0.639101,
+        "page": 9,
+        "filename": "Pair_1_Paper_A.pdf",
+        "section": "6 Discussion and Conclusions",
+        "pair": 1,
+        "paper": "A"
+      },
+      {
+        "rank": 4,
+        "id": "P1-A-p003-c008",
+        "cosine_similarity": 0.637251,
+        "pair": 1,
+        "paper": "A",
+        "section": "4 Experiments",
+        "filename": "Pair_1_Paper_A.pdf",
+        "page": 3
+      }
+    ],
+    "B": [
+      {
+        "rank": 1,
+        "id": "P1-B-p008-c008",
+        "cosine_similarity": 0.678514,
+        "section": "5 Defining Explanation",
+        "paper": "B",
+        "page": 8,
+        "filename": "Pair_1_Paper_B.pdf",
+        "pair": 1
+      },
+      {
+        "rank": 2,
+        "id": "P1-B-p002-c006",
+        "cosine_similarity": 0.664171,
+        "section": "2 Attention Might be Explanation",
+        "pair": 1,
+        "filename": "Pair_1_Paper_B.pdf",
+        "page": 2,
+        "paper": "B"
+      },
+      {
+        "rank": 3,
+        "id": "P1-B-p009-c004",
+        "cosine_similarity": 0.661437,
+        "paper": "B",
+        "section": "6 Attention is All you Need it to Be",
+        "page": 9,
+        "filename": "Pair_1_Paper_B.pdf",
+        "pair": 1
+      },
+      {
+        "rank": 4,
+        "id": "P1-B-p008-c005",
+        "cosine_similarity": 0.654524,
+        "filename": "Pair_1_Paper_B.pdf",
+        "pair": 1,
+        "page": 8,
+        "paper": "B",
+        "section": "5 Defining Explanation"
+      }
+    ]
+  }
+}

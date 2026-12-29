@@ -1,0 +1,37 @@
+{
+  "conflicting_claim": "Paper A claims that its Neural Collaborative Filtering (NCF) framework shows significant improvements over state-of-the-art methods on real-world datasets [Paper A, PDF p. 1, P2-A-p001-c004]. In contrast, Paper B claims that the NCF method is outperformed by simple baselines on one dataset and does not lead to much better results on another where it is also outperformed by a standard linear regression method [Paper B, PDF p. 8, P2-B-p008-c008].",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A proposes the Neural Collaborative Filtering (NCF) framework, utilizing a multi-layer perceptron, and reports through extensive experiments on two real-world datasets that NCF significantly outperforms state-of-the-art methods [Paper A, PDF p. 1, P2-A-p001-c004, P2-A-p002-c003]. Paper B evaluates recent neural recommendation approaches and finds that NCF is outperformed by simple baselines on one dataset and by a standard linear regression method on another, noting issues such as data splitting mistakes and the use of weak baselines [Paper B, PDF p. 8, P2-B-p008-c008]. Therefore, the main scientific disagreement concerns the effectiveness and performance of the NCF model compared to simpler baselines.",
+  "model": "gemini-3.5-flash-lite",
+  "model_version": "gemini-3.5-flash-lite",
+  "temperature": 0.0,
+  "pair": 2,
+  "setting": "baseline",
+  "prompt_sha256": "07c8bbb7983a5821541fe5af6899929912c5f9db7056f3f7b08dbe194f4913ab",
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "cited_ids": [
+    "P2-A-p001-c004",
+    "P2-A-p002-c003",
+    "P2-B-p008-c008"
+  ],
+  "unknown_citation_ids": [],
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 331,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 2056,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2056
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 2387,
+    "traffic_type": null
+  },
+  "elapsed_seconds": 2.02
+}

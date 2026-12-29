@@ -1,0 +1,93 @@
+{
+  "pair": 3,
+  "setting": "baseline",
+  "seed_k_per_paper": 4,
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "query": "Inhibiting and Facilitating Conditions of the Human Smile; Registered Replication Report: facial feedback, smiling muscles, pen holding, cartoon funniness, original and replication results",
+  "passages": {
+    "A": [
+      {
+        "rank": 1,
+        "id": "P3-A-p001-c001",
+        "cosine_similarity": 0.769057,
+        "section": "Unidentified",
+        "pair": 3,
+        "filename": "Pair_3_Paper_A.pdf",
+        "paper": "A",
+        "page": 1
+      },
+      {
+        "rank": 2,
+        "id": "P3-A-p001-c002",
+        "cosine_similarity": 0.752548,
+        "page": 1,
+        "filename": "Pair_3_Paper_A.pdf",
+        "pair": 3,
+        "paper": "A",
+        "section": "Unidentified"
+      },
+      {
+        "rank": 3,
+        "id": "P3-A-p003-c004",
+        "cosine_similarity": 0.703894,
+        "page": 3,
+        "pair": 3,
+        "filename": "Pair_3_Paper_A.pdf",
+        "section": "Unidentified",
+        "paper": "A"
+      },
+      {
+        "rank": 4,
+        "id": "P3-A-p003-c008",
+        "cosine_similarity": 0.701543,
+        "pair": 3,
+        "section": "Unidentified",
+        "filename": "Pair_3_Paper_A.pdf",
+        "paper": "A",
+        "page": 3
+      }
+    ],
+    "B": [
+      {
+        "rank": 1,
+        "id": "P3-B-p001-c004",
+        "cosine_similarity": 0.804722,
+        "section": "Unidentified",
+        "paper": "B",
+        "pair": 3,
+        "page": 1,
+        "filename": "Pair_3_Paper_B.pdf"
+      },
+      {
+        "rank": 2,
+        "id": "P3-B-p001-c006",
+        "cosine_similarity": 0.787095,
+        "paper": "B",
+        "section": "Abstract",
+        "filename": "Pair_3_Paper_B.pdf",
+        "page": 1,
+        "pair": 3
+      },
+      {
+        "rank": 3,
+        "id": "P3-B-p001-c005",
+        "cosine_similarity": 0.73741,
+        "page": 1,
+        "pair": 3,
+        "section": "Abstract",
+        "paper": "B",
+        "filename": "Pair_3_Paper_B.pdf"
+      },
+      {
+        "rank": 4,
+        "id": "P3-B-p002-c002",
+        "cosine_similarity": 0.666785,
+        "pair": 3,
+        "section": "Abstract",
+        "filename": "Pair_3_Paper_B.pdf",
+        "paper": "B",
+        "page": 2
+      }
+    ]
+  }
+}

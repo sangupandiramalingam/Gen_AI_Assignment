@@ -1,0 +1,93 @@
+{
+  "pair": 2,
+  "setting": "baseline",
+  "seed_k_per_paper": 4,
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "query": "Neural Collaborative Filtering; Are We Really Making Much Progress? neural recommendation, collaborative filtering, recommendation performance, evaluation baselines",
+  "passages": {
+    "A": [
+      {
+        "rank": 1,
+        "id": "P2-A-p001-c001",
+        "cosine_similarity": 0.657605,
+        "pair": 2,
+        "section": "Unidentified",
+        "page": 1,
+        "filename": "Pair_2_Paper_A.pdf",
+        "paper": "A"
+      },
+      {
+        "rank": 2,
+        "id": "P2-A-p001-c004",
+        "cosine_similarity": 0.619332,
+        "paper": "A",
+        "filename": "Pair_2_Paper_A.pdf",
+        "section": "ABSTRACT",
+        "page": 1,
+        "pair": 2
+      },
+      {
+        "rank": 3,
+        "id": "P2-A-p002-c001",
+        "cosine_similarity": 0.61698,
+        "filename": "Pair_2_Paper_A.pdf",
+        "page": 2,
+        "section": "1. INTRODUCTION",
+        "paper": "A",
+        "pair": 2
+      },
+      {
+        "rank": 4,
+        "id": "P2-A-p002-c003",
+        "cosine_similarity": 0.602084,
+        "filename": "Pair_2_Paper_A.pdf",
+        "page": 2,
+        "section": "1. INTRODUCTION",
+        "paper": "A",
+        "pair": 2
+      }
+    ],
+    "B": [
+      {
+        "rank": 1,
+        "id": "P2-B-p008-c008",
+        "cosine_similarity": 0.743057,
+        "pair": 2,
+        "page": 8,
+        "paper": "B",
+        "section": "4.2 Progress Assessment",
+        "filename": "Pair_2_Paper_B.pdf"
+      },
+      {
+        "rank": 2,
+        "id": "P2-B-p008-c009",
+        "cosine_similarity": 0.678078,
+        "paper": "B",
+        "filename": "Pair_2_Paper_B.pdf",
+        "pair": 2,
+        "page": 8,
+        "section": "4.2 Progress Assessment"
+      },
+      {
+        "rank": 3,
+        "id": "P2-B-p001-c004",
+        "cosine_similarity": 0.649961,
+        "filename": "Pair_2_Paper_B.pdf",
+        "pair": 2,
+        "section": "ABSTRACT",
+        "page": 1,
+        "paper": "B"
+      },
+      {
+        "rank": 4,
+        "id": "P2-B-p009-c010",
+        "cosine_similarity": 0.646367,
+        "pair": 2,
+        "paper": "B",
+        "page": 9,
+        "section": "REFERENCES",
+        "filename": "Pair_2_Paper_B.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "corpus_and_code_id": "cb65e7565a0c5da5",
+  "parser": "PyMuPDF",
+  "parser_version": "1.26.6",
+  "embedding": "all-MiniLM-L6-v2 (Chroma ONNX)",
+  "vector_database": "ChromaDB 1.5.9",
+  "chunk_size_words": 120,
+  "overlap_words": 25,
+  "baseline_k_per_paper": 4,
+  "improved_k_per_paper": 8,
+  "focused_seed_k_per_paper": 8,
+  "focused_following_chunks": 3,
+  "total_chunks": 595,
+  "papers": [
+    {
+      "filename": "Pair_1_Paper_A.pdf",
+      "pages": 14,
+      "chunks": 109,
+      "sha256": "3750735a8bfd5f7d960a7cdb1bbdf6e16ac34cf0d449cf5c4bc45e3c3549e607"
+    },
+    {
+      "filename": "Pair_1_Paper_B.pdf",
+      "pages": 10,
+      "chunks": 75,
+      "sha256": "874e427b9a56ce57360ca360b1dbd07f35ca9d2aad49a39ac5dfb7828e54ffaf"
+    },
+    {
+      "filename": "Pair_2_Paper_A.pdf",
+      "pages": 10,
+      "chunks": 107,
+      "sha256": "45177d4c9b98cc30eef4c8fdf3795ba790192e85a0c350ca597666342bb85b7d"
+    },
+    {
+      "filename": "Pair_2_Paper_B.pdf",
+      "pages": 10,
+      "chunks": 103,
+      "sha256": "772fd88ba7ae952415e34e5c3e89eced1bd77dfa2d2222a8c36440d6729bc9dd"
+    },
+    {
+      "filename": "Pair_3_Paper_A.pdf",
+      "pages": 10,
+      "chunks": 114,
+      "sha256": "270744ed5c47a292b7e2e343479570ee463209bd5f8a9530e8a52644cfc23387"
+    },
+    {
+      "filename": "Pair_3_Paper_B.pdf",
+      "pages": 12,
+      "chunks": 87,
+      "sha256": "c59b4a913709f183d08848c2f18c43bb330ed553ea10b5820940b1fb94850ee2"
+    }
+  ]
+}
